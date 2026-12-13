@@ -1,30 +1,29 @@
-Part,Description,Qty,Unit Price (USD),Total (USD),Vendor,Link,Notes
-42IF102 coil (white) 5-pack,Oscillator coils T1-T3 (variant: 10E 42IF102),1,4.10,4.10,AliExpress,https://www.aliexpress.com/item/1005007820580170.html,
-42IF103 coil (black) 5-pack,Volume filter coil T4 (variant: 10E 42IF103),1,4.10,4.10,AliExpress,https://www.aliexpress.com/item/1005007820580170.html,
-MC1496P,Mixer,1,1.45,1.45,AliExpress,https://www.aliexpress.com/item/1005012300723620.html,
-LM358P (DIP-8),Op amp,1,1.26,1.26,AliExpress,https://www.aliexpress.com/item/1005012594310065.html,
-LM386N-1,Speaker amplifier,1,1.73,1.73,AliExpress,https://www.aliexpress.com/item/1005012209113240.html,
-L7805,Voltage regulator,1,1.05,1.05,AliExpress,https://www.aliexpress.com/item/1005010001499498.html,
-2N5484,JFET transistors for the oscillators,1,1.26,1.26,AliExpress,https://www.aliexpress.com/item/1005007206614146.html,
-BC548,Transistor,1,1.05,1.05,AliExpress,https://www.aliexpress.com/item/1005009474771298.html,
-1N914 diode,Detector diode,1,3.16,3.16,AliExpress,https://www.aliexpress.com/item/1005012523671354.html,
-1N4007 diode,Power diodes,1,1.26,1.26,AliExpress,https://www.aliexpress.com/item/1005007038287886.html,
-Resistor kit (130 values),Resistors,1,6.90,6.90,AliExpress,https://www.aliexpress.com/item/1005006994662319.html,
-1.2k resistors,Resistor,1,1.26,1.26,AliExpress,https://www.aliexpress.com/item/33018946180.html,
-820 ohm resistors,Resistor,1,1.26,1.26,AliExpress,https://www.aliexpress.com/item/32315921326.html,
-Ceramic capacitor kit,Small capacitors incl. 0.1uF and 0.047uF,1,4.54,4.54,AliExpress,https://www.aliexpress.com/item/1005008244407175.html,
-Electrolytic capacitor kit,2.2/10/100/470 uF capacitors,1,0.99,0.99,AliExpress,https://www.aliexpress.com/item/1005005626707702.html,
-14-pin IC socket,Socket for the MC1496P,1,1.72,1.72,AliExpress,https://www.aliexpress.com/item/1005004879485249.html,
-8-pin DIP IC sockets,Sockets for the LM358 and LM386,1,1.05,1.05,AliExpress,https://www.aliexpress.com/item/32828706275.html,
-Trimpot (2k),Volume range tuning,1,1.05,1.05,AliExpress,https://www.aliexpress.com/item/1005004550780370.html,
-Volume pot (A10K),Volume,1,1.05,1.05,AliExpress,https://www.aliexpress.com/item/1005006822834391.html,
-Telescopic antenna,Pitch control,1,2.66,2.66,AliExpress,https://www.aliexpress.com/item/1005004092248044.html,
-Aluminium sheet 1mm,Volume plate,1,0.99,0.99,AliExpress,https://www.aliexpress.com/item/1005007137547507.html,
-50mm speaker,Built-in speaker,1,1.26,1.26,AliExpress,https://www.aliexpress.com/item/1005005373066118.html,
-DC jack (female),Power input,1,1.05,1.05,AliExpress,https://www.aliexpress.com/item/1005008315130927.html,
-12V 0.5A power adapter (US),Power supply,1,0.99,0.99,AliExpress,https://www.aliexpress.com/item/1005005815301733.html,
-KCD1 rocker switch,Power switch,1,1.19,1.19,AliExpress,https://www.aliexpress.com/item/1005009720874998.html,
-1/4 inch mono jack (PJ-612A) 2-pack,Line output for a guitar amp,1,0.99,0.99,AliExpress,https://www.aliexpress.com/item/1005005829920599.html,
-PCB (100x100 mm 2-layer),Main circuit board,5,0.00,0.00,JLCPCB,https://jlcpcb.com,I will pay for the PCB myself (not from the grant)
-Shipping,Coil store shipping (rest is free shipping),1,5.23,5.23,AliExpress,,
-Tax (HST 13%),For the whole order,1,7.10,7.10,AliExpress,,
+Item,Qty,Supplier,Cost/item,Total Cost,link
+42IF102 coil (white) 5-pack,1,AliExpress,$4.10,$4.10,https://www.aliexpress.com/item/1005007820580170.html
+42IF103 coil (black) 5-pack,1,AliExpress,$4.10,$4.10,https://www.aliexpress.com/item/1005007820580170.html
+MC1496P,1,AliExpress,$1.45,$1.45,https://www.aliexpress.com/item/1005012300723620.html
+LM358P (DIP-8),1,AliExpress,$1.26,$1.26,https://www.aliexpress.com/item/1005012594310065.html
+LM386N-1,1,AliExpress,$1.73,$1.73,https://www.aliexpress.com/item/1005012209113240.html
+L7805,1,AliExpress,$1.05,$1.05,https://www.aliexpress.com/item/1005010001499498.html
+2N5484,1,AliExpress,$1.26,$1.26,https://www.aliexpress.com/item/1005007206614146.html
+BC548,1,AliExpress,$1.05,$1.05,https://www.aliexpress.com/item/1005009474771298.html
+1N914 diode,1,AliExpress,$3.16,$3.16,https://www.aliexpress.com/item/1005012523671354.html
+1N4007 diode,1,AliExpress,$1.26,$1.26,https://www.aliexpress.com/item/1005007038287886.html
+Resistor kit (130 values),1,AliExpress,$6.90,$6.90,https://www.aliexpress.com/item/1005006994662319.html
+1.2k resistors,1,AliExpress,$1.26,$1.26,https://www.aliexpress.com/item/33018946180.html
+820 ohm resistors,1,AliExpress,$1.26,$1.26,https://www.aliexpress.com/item/32315921326.html
+Ceramic capacitor kit,1,AliExpress,$4.54,$4.54,https://www.aliexpress.com/item/1005008244407175.html
+Electrolytic capacitor kit,1,AliExpress,$0.99,$0.99,https://www.aliexpress.com/item/1005005626707702.html
+14-pin IC socket,1,AliExpress,$1.72,$1.72,https://www.aliexpress.com/item/1005004879485249.html
+8-pin DIP IC sockets,1,AliExpress,$1.05,$1.05,https://www.aliexpress.com/item/32828706275.html
+Trimpot (2k),1,AliExpress,$1.05,$1.05,https://www.aliexpress.com/item/1005004550780370.html
+Volume pot (A10K),1,AliExpress,$1.05,$1.05,https://www.aliexpress.com/item/1005006822834391.html
+Telescopic antenna,1,AliExpress,$2.66,$2.66,https://www.aliexpress.com/item/1005004092248044.html
+Aluminium sheet 1mm,1,AliExpress,$0.99,$0.99,https://www.aliexpress.com/item/1005007137547507.html
+50mm speaker,1,AliExpress,$1.26,$1.26,https://www.aliexpress.com/item/1005005373066118.html
+DC jack (female),1,AliExpress,$1.05,$1.05,https://www.aliexpress.com/item/1005008315130927.html
+12V 0.5A power adapter (US),1,AliExpress,$0.99,$0.99,https://www.aliexpress.com/item/1005005815301733.html
+KCD1 rocker switch,1,AliExpress,$1.19,$1.19,https://www.aliexpress.com/item/1005009720874998.html
+1/4 inch mono jack (PJ-612A) 2-pack,1,AliExpress,$0.99,$0.99,https://www.aliexpress.com/item/1005005829920599.html
+PCB (100x100 mm 2-layer),5,JLCPCB,$0.00,$0.00,https://jlcpcb.com
+Estimated total shipping,1,,,$0.00,
