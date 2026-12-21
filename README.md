@@ -10,3 +10,19 @@ I finished the schematic, it is by far the larges ont I have made. 2026-10-24
 <img width="1809" height="1494" alt="theremin_3d_rayt" src="https://github.com/user-attachments/assets/3b916182-3412-47cf-be46-1023898ffe11" />
 <img width="1071" height="1080" alt="theremin_pcb" src="https://github.com/user-attachments/assets/26f72733-2846-46a6-82bf-5c23aae5d3af" />
 I finished the PCB for the theremin.
+
+Here is the 3d box I made to hold it.
+<img width="1305" height="1311" alt="image" src="https://github.com/user-attachments/assets/dc2f254c-eba1-466c-939f-b7e34504ff4e" />
+<img width="1278" height="1041" alt="image" src="https://github.com/user-attachments/assets/b7255dbb-512a-42b9-8be8-f582ec72b1d6" />
+<img width="1473" height="1233" alt="image" src="https://github.com/user-attachments/assets/e955a80c-f1bb-4010-9b13-f4e87a94c698" />
+
+
+The big idea about how a theremin works is this. There are two main circuits in a theremin. The first controls the frequency (your pitch) and the second controls the volume, and they work in two different ways.
+
+Pitch works like this. Your hand makes a capacitor with the antenna. This capacitance is only a few picofarads and gets larger as you move your hand closer. That capacitance changes one of the radio oscillators, and a second oscillator running at a fixed rate is compared to it by a mixer. The difference between them is how you get your pitch.
+
+A third oscillator works for the volume. It compares the capacitance of your hand and the plate with one other oscillator, and depending on the difference, that becomes signal strength. That's how you control the volume.
+
+There's a speaker amp and a jack, and it runs off a 12 V wall adapter.
+
+The process was mostly finding the schematic, replicating it, making the case for it, and then making the BOM CSV and everything else.
